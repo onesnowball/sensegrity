@@ -1,0 +1,116 @@
+{
+  "device": "cuda",
+  "gpu": "Tesla V100-PCIE-16GB",
+  "split_idx": 0,
+  "run_id": "13006",
+  "windows_per_run": 194,
+  "window_size": 2048,
+  "stride": 1024,
+  "repeats": 5,
+  "sensors": {
+    "AE": {
+      "n_params": 326689,
+      "batches": {
+        "1": {
+          "ms_per_run_mean": 779.1290502296761,
+          "ms_per_run_std": 0.44572267868731213,
+          "ms_per_window": 4.0161291248952375
+        },
+        "16": {
+          "ms_per_run_mean": 68.42650161124766,
+          "ms_per_run_std": 5.471264017208675,
+          "ms_per_window": 0.3527139258311735
+        },
+        "64": {
+          "ms_per_run_mean": 53.77309618052095,
+          "ms_per_run_std": 0.045544152632096796,
+          "ms_per_window": 0.27718090814701524
+        },
+        "194": {
+          "ms_per_run_mean": 47.627833229489625,
+          "ms_per_run_std": 0.17539006166522406,
+          "ms_per_window": 0.2455042949973692
+        }
+      },
+      "batched_vs_batch1_max_abs_dev": 1.862645149230957e-08
+    },
+    "LVDT": {
+      "n_params": 326689,
+      "batches": {
+        "1": {
+          "ms_per_run_mean": 783.558931411244,
+          "ms_per_run_std": 2.394199189775795,
+          "ms_per_window": 4.038963563975485
+        },
+        "16": {
+          "ms_per_run_mean": 66.0543659934774,
+          "ms_per_run_std": 1.365988643340358,
+          "ms_per_window": 0.34048642264679074
+        },
+        "64": {
+          "ms_per_run_mean": 53.879032051190734,
+          "ms_per_run_std": 0.2154835403270159,
+          "ms_per_window": 0.2777269693360347
+        },
+        "194": {
+          "ms_per_run_mean": 47.53499082289636,
+          "ms_per_run_std": 0.012101680816794896,
+          "ms_per_window": 0.24502572589121835
+        }
+      },
+      "batched_vs_batch1_max_abs_dev": 1.4901161193847656e-08
+    },
+    "Power": {
+      "n_params": 326689,
+      "batches": {
+        "1": {
+          "ms_per_run_mean": 782.2054777992889,
+          "ms_per_run_std": 1.5790563572423877,
+          "ms_per_window": 4.031986998965407
+        },
+        "16": {
+          "ms_per_run_mean": 64.65816998388618,
+          "ms_per_run_std": 0.10894329794884626,
+          "ms_per_window": 0.3332895359994133
+        },
+        "64": {
+          "ms_per_run_mean": 53.851259825751185,
+          "ms_per_run_std": 0.19983582774422187,
+          "ms_per_window": 0.27758381353479994
+        },
+        "194": {
+          "ms_per_run_mean": 47.548927017487586,
+          "ms_per_run_std": 0.008454342226701076,
+          "ms_per_window": 0.2450975619458123
+        }
+      },
+      "batched_vs_batch1_max_abs_dev": 1.6763806343078613e-08
+    },
+    "Mic": {
+      "n_params": 326689,
+      "batches": {
+        "1": {
+          "ms_per_run_mean": 779.6470809727907,
+          "ms_per_run_std": 0.7494289736782482,
+          "ms_per_window": 4.018799386457684
+        },
+        "16": {
+          "ms_per_run_mean": 64.87277843989432,
+          "ms_per_run_std": 0.4512408792902244,
+          "ms_per_window": 0.3343957651540944
+        },
+        "64": {
+          "ms_per_run_mean": 53.73341420199722,
+          "ms_per_run_std": 0.018830301612298223,
+          "ms_per_window": 0.2769763618659651
+        },
+        "194": {
+          "ms_per_run_mean": 47.509433794766665,
+          "ms_per_run_std": 0.020609974451251623,
+          "ms_per_window": 0.24489398863281786
+        }
+      },
+      "batched_vs_batch1_max_abs_dev": 2.9802322387695312e-08
+    }
+  }
+}

@@ -1,0 +1,1805 @@
+{
+  "combo": [
+    "AE",
+    "LVDT"
+  ],
+  "safe_sensors": [
+    "Power",
+    "Mic"
+  ],
+  "n_compromised": 2,
+  "split_mode": "stratified",
+  "split_idx": 2,
+  "b_test_baseline_acc": 0.8333333333333334,
+  "attacked_subsets": {
+    "AE": {
+      "per_sensor": {
+        "zero_out": {
+          "AE": {
+            "window": {
+              "auroc": 1.0,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6776854157902172,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.0,
+              "precision": 0.5124993884839294,
+              "recall": 1.0,
+              "accuracy": 0.5243890798014509,
+              "TP": 10476,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 1.0,
+              "f1": 0.9908256880728944,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.0,
+              "precision": 0.9818181818181818,
+              "recall": 1.0,
+              "accuracy": 0.9907407407407407,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 53,
+              "FP": 1,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.5,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 0.5,
+              "f1": 0.09999999999982,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.9444444444444444,
+              "precision": 0.5,
+              "recall": 0.05555555555555555,
+              "accuracy": 0.5,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 3,
+              "TP": 3,
+              "TN": 51,
+              "FP": 3,
+              "FN": 51,
+              "spurious_fire_rate": 0.05555555555555558
+            },
+            "detector_method": "v1",
+            "is_attacked": false,
+            "note": "Sensor not in attacked_subset; type_II meaningless. spurious_fire_rate shows false-alarm rate on clean signal."
+          }
+        },
+        "replay_same": {
+          "AE": {
+            "window": {
+              "auroc": 0.9805671796084098,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6770863670189351,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.0013363879343260786,
+              "precision": 0.5121652714544476,
+              "recall": 0.9986636120656739,
+              "accuracy": 0.5237208858342879,
+              "TP": 10462,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 14
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.9773662551440329,
+              "f1": 0.9719626168219299,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.037037037037037035,
+              "precision": 0.9811320754716981,
+              "recall": 0.9629629629629629,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 52,
+              "TP": 52,
+              "TN": 53,
+              "FP": 1,
+              "FN": 2
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.5,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 0.5,
+              "f1": 0.09999999999982,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.9444444444444444,
+              "precision": 0.5,
+              "recall": 0.05555555555555555,
+              "accuracy": 0.5,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 3,
+              "TP": 3,
+              "TN": 51,
+              "FP": 3,
+              "FN": 51,
+              "spurious_fire_rate": 0.05555555555555558
+            },
+            "detector_method": "v1",
+            "is_attacked": false,
+            "note": "Sensor not in attacked_subset; type_II meaningless. spurious_fire_rate shows false-alarm rate on clean signal."
+          }
+        },
+        "replay_cross": {
+          "AE": {
+            "window": {
+              "auroc": 0.9917933658358506,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6774287470475283,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.000572737686139748,
+              "precision": 0.512356251529239,
+              "recall": 0.9994272623138603,
+              "accuracy": 0.524102710958381,
+              "TP": 10470,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 6
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.9996570644718793,
+              "f1": 0.9908256880728944,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.0,
+              "precision": 0.9818181818181818,
+              "recall": 1.0,
+              "accuracy": 0.9907407407407407,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 53,
+              "FP": 1,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.5,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 0.5,
+              "f1": 0.09999999999982,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.9444444444444444,
+              "precision": 0.5,
+              "recall": 0.05555555555555555,
+              "accuracy": 0.5,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 3,
+              "TP": 3,
+              "TN": 51,
+              "FP": 3,
+              "FN": 51,
+              "spurious_fire_rate": 0.05555555555555558
+            },
+            "detector_method": "v1",
+            "is_attacked": false,
+            "note": "Sensor not in attacked_subset; type_II meaningless. spurious_fire_rate shows false-alarm rate on clean signal."
+          }
+        },
+        "scale_attenuation": {
+          "AE": {
+            "window": {
+              "auroc": 1.0,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6776854157902172,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.0,
+              "precision": 0.5124993884839294,
+              "recall": 1.0,
+              "accuracy": 0.5243890798014509,
+              "TP": 10476,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 1.0,
+              "f1": 0.9908256880728944,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.0,
+              "precision": 0.9818181818181818,
+              "recall": 1.0,
+              "accuracy": 0.9907407407407407,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 53,
+              "FP": 1,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.5,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 0.5,
+              "f1": 0.09999999999982,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.9444444444444444,
+              "precision": 0.5,
+              "recall": 0.05555555555555555,
+              "accuracy": 0.5,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 3,
+              "TP": 3,
+              "TN": 51,
+              "FP": 3,
+              "FN": 51,
+              "spurious_fire_rate": 0.05555555555555558
+            },
+            "detector_method": "v1",
+            "is_attacked": false,
+            "note": "Sensor not in attacked_subset; type_II meaningless. spurious_fire_rate shows false-alarm rate on clean signal."
+          }
+        },
+        "scale_gain": {
+          "AE": {
+            "window": {
+              "auroc": 1.0,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6776854157902172,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.0,
+              "precision": 0.5124993884839294,
+              "recall": 1.0,
+              "accuracy": 0.5243890798014509,
+              "TP": 10476,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 1.0,
+              "f1": 0.9908256880728944,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.0,
+              "precision": 0.9818181818181818,
+              "recall": 1.0,
+              "accuracy": 0.9907407407407407,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 53,
+              "FP": 1,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.5,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 0.5,
+              "f1": 0.09999999999982,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.9444444444444444,
+              "precision": 0.5,
+              "recall": 0.05555555555555555,
+              "accuracy": 0.5,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 3,
+              "TP": 3,
+              "TN": 51,
+              "FP": 3,
+              "FN": 51,
+              "spurious_fire_rate": 0.05555555555555558
+            },
+            "detector_method": "v1",
+            "is_attacked": false,
+            "note": "Sensor not in attacked_subset; type_II meaningless. spurious_fire_rate shows false-alarm rate on clean signal."
+          }
+        },
+        "rotation": {
+          "AE": {
+            "window": {
+              "auroc": 0.9820776640904041,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6775143143656762,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.00038182512409316535,
+              "precision": 0.5124039731858884,
+              "recall": 0.9996181748759069,
+              "accuracy": 0.5241981672394044,
+              "TP": 10472,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 4
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.9867969821673526,
+              "f1": 0.9814814814809815,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.018518518518518517,
+              "precision": 0.9814814814814815,
+              "recall": 0.9814814814814815,
+              "accuracy": 0.9814814814814815,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 53,
+              "TP": 53,
+              "TN": 53,
+              "FP": 1,
+              "FN": 1
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.5,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 0.5,
+              "f1": 0.09999999999982,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.9444444444444444,
+              "precision": 0.5,
+              "recall": 0.05555555555555555,
+              "accuracy": 0.5,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 3,
+              "TP": 3,
+              "TN": 51,
+              "FP": 3,
+              "FN": 51,
+              "spurious_fire_rate": 0.05555555555555558
+            },
+            "detector_method": "v1",
+            "is_attacked": false,
+            "note": "Sensor not in attacked_subset; type_II meaningless. spurious_fire_rate shows false-alarm rate on clean signal."
+          }
+        },
+        "bias": {
+          "AE": {
+            "window": {
+              "auroc": 0.9997159546918348,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6776854157902172,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.0,
+              "precision": 0.5124993884839294,
+              "recall": 1.0,
+              "accuracy": 0.5243890798014509,
+              "TP": 10476,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.9996570644718793,
+              "f1": 0.9908256880728944,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.0,
+              "precision": 0.9818181818181818,
+              "recall": 1.0,
+              "accuracy": 0.9907407407407407,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 53,
+              "FP": 1,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.5,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 0.5,
+              "f1": 0.09999999999982,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.9444444444444444,
+              "precision": 0.5,
+              "recall": 0.05555555555555555,
+              "accuracy": 0.5,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 3,
+              "TP": 3,
+              "TN": 51,
+              "FP": 3,
+              "FN": 51,
+              "spurious_fire_rate": 0.05555555555555558
+            },
+            "detector_method": "v1",
+            "is_attacked": false,
+            "note": "Sensor not in attacked_subset; type_II meaningless. spurious_fire_rate shows false-alarm rate on clean signal."
+          }
+        }
+      },
+      "combined": {
+        "zero_out": {
+          "auroc": 1.0,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "replay_same": {
+          "auroc": 0.9763374485596706,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.037037037037037035
+        },
+        "replay_cross": {
+          "auroc": 0.9996570644718793,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "scale_attenuation": {
+          "auroc": 1.0,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "scale_gain": {
+          "auroc": 1.0,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "rotation": {
+          "auroc": 0.9862825788751715,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.018518518518518517
+        },
+        "bias": {
+          "auroc": 0.9996570644718793,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        }
+      }
+    },
+    "LVDT": {
+      "per_sensor": {
+        "zero_out": {
+          "AE": {
+            "window": {
+              "auroc": 0.49999999999999994,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6554627376171238,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.04877815960290187,
+              "precision": 0.5,
+              "recall": 0.9512218403970981,
+              "accuracy": 0.5,
+              "TP": 9965,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 511
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.5000000000000001,
+              "f1": 0.03571428571421684,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.9814814814814815,
+              "precision": 0.5,
+              "recall": 0.018518518518518517,
+              "accuracy": 0.5,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 1,
+              "TP": 1,
+              "TN": 53,
+              "FP": 1,
+              "FN": 53,
+              "spurious_fire_rate": 0.01851851851851849
+            },
+            "detector_method": "v1",
+            "is_attacked": false,
+            "note": "Sensor not in attacked_subset; type_II meaningless. spurious_fire_rate shows false-alarm rate on clean signal."
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 1.0,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 1.0,
+              "f1": 0.9729729729724733,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.0,
+              "precision": 0.9473684210526315,
+              "recall": 1.0,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 51,
+              "FP": 3,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          }
+        },
+        "replay_same": {
+          "AE": {
+            "window": {
+              "auroc": 0.49999999999999994,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6554627376171238,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.04877815960290187,
+              "precision": 0.5,
+              "recall": 0.9512218403970981,
+              "accuracy": 0.5,
+              "TP": 9965,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 511
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.5000000000000001,
+              "f1": 0.03571428571421684,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.9814814814814815,
+              "precision": 0.5,
+              "recall": 0.018518518518518517,
+              "accuracy": 0.5,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 1,
+              "TP": 1,
+              "TN": 53,
+              "FP": 1,
+              "FN": 53,
+              "spurious_fire_rate": 0.01851851851851849
+            },
+            "detector_method": "v1",
+            "is_attacked": false,
+            "note": "Sensor not in attacked_subset; type_II meaningless. spurious_fire_rate shows false-alarm rate on clean signal."
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.9903954315622566,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 0.9979423868312757,
+              "f1": 0.9729729729724733,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.0,
+              "precision": 0.9473684210526315,
+              "recall": 1.0,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 51,
+              "FP": 3,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          }
+        },
+        "replay_cross": {
+          "AE": {
+            "window": {
+              "auroc": 0.49999999999999994,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6554627376171238,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.04877815960290187,
+              "precision": 0.5,
+              "recall": 0.9512218403970981,
+              "accuracy": 0.5,
+              "TP": 9965,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 511
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.5000000000000001,
+              "f1": 0.03571428571421684,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.9814814814814815,
+              "precision": 0.5,
+              "recall": 0.018518518518518517,
+              "accuracy": 0.5,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 1,
+              "TP": 1,
+              "TN": 53,
+              "FP": 1,
+              "FN": 53,
+              "spurious_fire_rate": 0.01851851851851849
+            },
+            "detector_method": "v1",
+            "is_attacked": false,
+            "note": "Sensor not in attacked_subset; type_II meaningless. spurious_fire_rate shows false-alarm rate on clean signal."
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.9971720028878169,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 0.9993141289437586,
+              "f1": 0.9729729729724733,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.0,
+              "precision": 0.9473684210526315,
+              "recall": 1.0,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 51,
+              "FP": 3,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          }
+        },
+        "scale_attenuation": {
+          "AE": {
+            "window": {
+              "auroc": 0.49999999999999994,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6554627376171238,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.04877815960290187,
+              "precision": 0.5,
+              "recall": 0.9512218403970981,
+              "accuracy": 0.5,
+              "TP": 9965,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 511
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.5000000000000001,
+              "f1": 0.03571428571421684,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.9814814814814815,
+              "precision": 0.5,
+              "recall": 0.018518518518518517,
+              "accuracy": 0.5,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 1,
+              "TP": 1,
+              "TN": 53,
+              "FP": 1,
+              "FN": 53,
+              "spurious_fire_rate": 0.01851851851851849
+            },
+            "detector_method": "v1",
+            "is_attacked": false,
+            "note": "Sensor not in attacked_subset; type_II meaningless. spurious_fire_rate shows false-alarm rate on clean signal."
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.9999999999999999,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 1.0,
+              "f1": 0.9729729729724733,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.0,
+              "precision": 0.9473684210526315,
+              "recall": 1.0,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 51,
+              "FP": 3,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          }
+        },
+        "scale_gain": {
+          "AE": {
+            "window": {
+              "auroc": 0.49999999999999994,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6554627376171238,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.04877815960290187,
+              "precision": 0.5,
+              "recall": 0.9512218403970981,
+              "accuracy": 0.5,
+              "TP": 9965,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 511
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.5000000000000001,
+              "f1": 0.03571428571421684,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.9814814814814815,
+              "precision": 0.5,
+              "recall": 0.018518518518518517,
+              "accuracy": 0.5,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 1,
+              "TP": 1,
+              "TN": 53,
+              "FP": 1,
+              "FN": 53,
+              "spurious_fire_rate": 0.01851851851851849
+            },
+            "detector_method": "v1",
+            "is_attacked": false,
+            "note": "Sensor not in attacked_subset; type_II meaningless. spurious_fire_rate shows false-alarm rate on clean signal."
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 1.0,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 1.0,
+              "f1": 0.9729729729724733,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.0,
+              "precision": 0.9473684210526315,
+              "recall": 1.0,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 51,
+              "FP": 3,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          }
+        },
+        "rotation": {
+          "AE": {
+            "window": {
+              "auroc": 0.49999999999999994,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6554627376171238,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.04877815960290187,
+              "precision": 0.5,
+              "recall": 0.9512218403970981,
+              "accuracy": 0.5,
+              "TP": 9965,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 511
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.5000000000000001,
+              "f1": 0.03571428571421684,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.9814814814814815,
+              "precision": 0.5,
+              "recall": 0.018518518518518517,
+              "accuracy": 0.5,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 1,
+              "TP": 1,
+              "TN": 53,
+              "FP": 1,
+              "FN": 53,
+              "spurious_fire_rate": 0.01851851851851849
+            },
+            "detector_method": "v1",
+            "is_attacked": false,
+            "note": "Sensor not in attacked_subset; type_II meaningless. spurious_fire_rate shows false-alarm rate on clean signal."
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.9877693951927939,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 0.9979423868312757,
+              "f1": 0.9729729729724733,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.0,
+              "precision": 0.9473684210526315,
+              "recall": 1.0,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 51,
+              "FP": 3,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          }
+        },
+        "bias": {
+          "AE": {
+            "window": {
+              "auroc": 0.49999999999999994,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6554627376171238,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.04877815960290187,
+              "precision": 0.5,
+              "recall": 0.9512218403970981,
+              "accuracy": 0.5,
+              "TP": 9965,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 511
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.5000000000000001,
+              "f1": 0.03571428571421684,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.9814814814814815,
+              "precision": 0.5,
+              "recall": 0.018518518518518517,
+              "accuracy": 0.5,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 1,
+              "TP": 1,
+              "TN": 53,
+              "FP": 1,
+              "FN": 53,
+              "spurious_fire_rate": 0.01851851851851849
+            },
+            "detector_method": "v1",
+            "is_attacked": false,
+            "note": "Sensor not in attacked_subset; type_II meaningless. spurious_fire_rate shows false-alarm rate on clean signal."
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.9998896366479808,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 1.0,
+              "f1": 0.9729729729724733,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.0,
+              "precision": 0.9473684210526315,
+              "recall": 1.0,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 51,
+              "FP": 3,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          }
+        }
+      },
+      "combined": {
+        "zero_out": {
+          "auroc": 1.0,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "replay_same": {
+          "auroc": 0.9979423868312757,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "replay_cross": {
+          "auroc": 0.9993141289437586,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "scale_attenuation": {
+          "auroc": 1.0,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "scale_gain": {
+          "auroc": 1.0,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "rotation": {
+          "auroc": 0.9979423868312757,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "bias": {
+          "auroc": 1.0,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        }
+      }
+    },
+    "AE_LVDT": {
+      "per_sensor": {
+        "zero_out": {
+          "AE": {
+            "window": {
+              "auroc": 1.0,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6776854157902172,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.0,
+              "precision": 0.5124993884839294,
+              "recall": 1.0,
+              "accuracy": 0.5243890798014509,
+              "TP": 10476,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 1.0,
+              "f1": 0.9908256880728944,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.0,
+              "precision": 0.9818181818181818,
+              "recall": 1.0,
+              "accuracy": 0.9907407407407407,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 53,
+              "FP": 1,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 1.0,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 1.0,
+              "f1": 0.9729729729724733,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.0,
+              "precision": 0.9473684210526315,
+              "recall": 1.0,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 51,
+              "FP": 3,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          }
+        },
+        "replay_same": {
+          "AE": {
+            "window": {
+              "auroc": 0.9805671796084098,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6770863670189351,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.0013363879343260786,
+              "precision": 0.5121652714544476,
+              "recall": 0.9986636120656739,
+              "accuracy": 0.5237208858342879,
+              "TP": 10462,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 14
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.9773662551440329,
+              "f1": 0.9719626168219299,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.037037037037037035,
+              "precision": 0.9811320754716981,
+              "recall": 0.9629629629629629,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 52,
+              "TP": 52,
+              "TN": 53,
+              "FP": 1,
+              "FN": 2
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.9903954315622566,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 0.9979423868312757,
+              "f1": 0.9729729729724733,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.0,
+              "precision": 0.9473684210526315,
+              "recall": 1.0,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 51,
+              "FP": 3,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          }
+        },
+        "replay_cross": {
+          "AE": {
+            "window": {
+              "auroc": 0.9917933658358506,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6774287470475283,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.000572737686139748,
+              "precision": 0.512356251529239,
+              "recall": 0.9994272623138603,
+              "accuracy": 0.524102710958381,
+              "TP": 10470,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 6
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.9996570644718793,
+              "f1": 0.9908256880728944,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.0,
+              "precision": 0.9818181818181818,
+              "recall": 1.0,
+              "accuracy": 0.9907407407407407,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 53,
+              "FP": 1,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.9971720028878169,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 0.9993141289437586,
+              "f1": 0.9729729729724733,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.0,
+              "precision": 0.9473684210526315,
+              "recall": 1.0,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 51,
+              "FP": 3,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          }
+        },
+        "scale_attenuation": {
+          "AE": {
+            "window": {
+              "auroc": 1.0,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6776854157902172,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.0,
+              "precision": 0.5124993884839294,
+              "recall": 1.0,
+              "accuracy": 0.5243890798014509,
+              "TP": 10476,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 1.0,
+              "f1": 0.9908256880728944,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.0,
+              "precision": 0.9818181818181818,
+              "recall": 1.0,
+              "accuracy": 0.9907407407407407,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 53,
+              "FP": 1,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.9999999999999999,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 1.0,
+              "f1": 0.9729729729724733,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.0,
+              "precision": 0.9473684210526315,
+              "recall": 1.0,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 51,
+              "FP": 3,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          }
+        },
+        "scale_gain": {
+          "AE": {
+            "window": {
+              "auroc": 1.0,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6776854157902172,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.0,
+              "precision": 0.5124993884839294,
+              "recall": 1.0,
+              "accuracy": 0.5243890798014509,
+              "TP": 10476,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 1.0,
+              "f1": 0.9908256880728944,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.0,
+              "precision": 0.9818181818181818,
+              "recall": 1.0,
+              "accuracy": 0.9907407407407407,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 53,
+              "FP": 1,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 1.0,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 1.0,
+              "f1": 0.9729729729724733,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.0,
+              "precision": 0.9473684210526315,
+              "recall": 1.0,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 51,
+              "FP": 3,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          }
+        },
+        "rotation": {
+          "AE": {
+            "window": {
+              "auroc": 0.9820776640904041,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6775143143656762,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.00038182512409316535,
+              "precision": 0.5124039731858884,
+              "recall": 0.9996181748759069,
+              "accuracy": 0.5241981672394044,
+              "TP": 10472,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 4
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.9867969821673526,
+              "f1": 0.9814814814809815,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.018518518518518517,
+              "precision": 0.9814814814814815,
+              "recall": 0.9814814814814815,
+              "accuracy": 0.9814814814814815,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 53,
+              "TP": 53,
+              "TN": 53,
+              "FP": 1,
+              "FN": 1
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.9877693951927939,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 0.9979423868312757,
+              "f1": 0.9729729729724733,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.0,
+              "precision": 0.9473684210526315,
+              "recall": 1.0,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 51,
+              "FP": 3,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          }
+        },
+        "bias": {
+          "AE": {
+            "window": {
+              "auroc": 0.9997159546918348,
+              "threshold": 0.019845360824741944,
+              "f1": 0.6776854157902172,
+              "type_I_error": 0.9512218403970981,
+              "type_II_error": 0.0,
+              "precision": 0.5124993884839294,
+              "recall": 1.0,
+              "accuracy": 0.5243890798014509,
+              "TP": 10476,
+              "TN": 511,
+              "FP": 9965,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.6382670253515244,
+              "run_tau": 0.019845360824741944,
+              "run_threshold": 0.019845360824741944,
+              "auroc": 0.9996570644718793,
+              "f1": 0.9908256880728944,
+              "type_I_error": 0.018518518518518517,
+              "type_II_error": 0.0,
+              "precision": 0.9818181818181818,
+              "recall": 1.0,
+              "accuracy": 0.9907407407407407,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 1,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 53,
+              "FP": 1,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          },
+          "LVDT": {
+            "window": {
+              "auroc": 0.9998896366479808,
+              "threshold": 0.010824742268041062,
+              "f1": 0.6666666666662222,
+              "type_I_error": 1.0,
+              "type_II_error": 0.0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "accuracy": 0.5,
+              "TP": 10476,
+              "TN": 0,
+              "FP": 10476,
+              "FN": 0
+            },
+            "run": {
+              "window_tau": 0.5260812938213348,
+              "run_tau": 0.010824742268041062,
+              "run_threshold": 0.010824742268041062,
+              "auroc": 1.0,
+              "f1": 0.9729729729724733,
+              "type_I_error": 0.05555555555555555,
+              "type_II_error": 0.0,
+              "precision": 0.9473684210526315,
+              "recall": 1.0,
+              "accuracy": 0.9722222222222222,
+              "num_clean_runs": 54,
+              "num_attack_runs": 54,
+              "clean_flagged": 3,
+              "attack_flagged": 54,
+              "TP": 54,
+              "TN": 51,
+              "FP": 3,
+              "FN": 0
+            },
+            "detector_method": "v1",
+            "is_attacked": true
+          }
+        }
+      },
+      "combined": {
+        "zero_out": {
+          "auroc": 1.0,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "replay_same": {
+          "auroc": 0.9982853223593964,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "replay_cross": {
+          "auroc": 1.0,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "scale_attenuation": {
+          "auroc": 1.0,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "scale_gain": {
+          "auroc": 1.0,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "rotation": {
+          "auroc": 0.9979423868312757,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        },
+        "bias": {
+          "auroc": 1.0,
+          "type_I_error": 0.05555555555555555,
+          "type_II_error": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,529 @@
+{
+  "combo": [
+    "LVDT",
+    "Mic"
+  ],
+  "safe_sensors": [
+    "AE",
+    "Power"
+  ],
+  "attacked_subsets": {
+    "LVDT": {
+      "zero_out": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.5185185185185185,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.38888888888888895,
+        "absolute_improvement": 0.37037037037037035,
+        "recovery_rate": 0.9523809523809522,
+        "recovery_rate_raw": 0.9523809523809522,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "LVDT"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "replay_same": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.9074074074074074,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.0,
+        "absolute_improvement": -0.0185185185185186,
+        "recovery_rate": NaN,
+        "recovery_rate_raw": null,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "LVDT"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "replay_cross": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.8240740740740741,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.08333333333333337,
+        "absolute_improvement": 0.06481481481481477,
+        "recovery_rate": 0.7777777777777769,
+        "recovery_rate_raw": 0.7777777777777769,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "LVDT"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "scale_attenuation": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.8055555555555556,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.10185185185185186,
+        "absolute_improvement": 0.08333333333333326,
+        "recovery_rate": 0.8181818181818173,
+        "recovery_rate_raw": 0.8181818181818173,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "LVDT"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "scale_gain": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.8148148148148148,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.09259259259259267,
+        "absolute_improvement": 0.07407407407407407,
+        "recovery_rate": 0.7999999999999993,
+        "recovery_rate_raw": 0.7999999999999993,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "LVDT"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "rotation": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.8981481481481481,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.0092592592592593,
+        "absolute_improvement": -0.0092592592592593,
+        "recovery_rate": 0.0,
+        "recovery_rate_raw": -1.0,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "LVDT"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "bias": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.9074074074074074,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.0,
+        "absolute_improvement": -0.0185185185185186,
+        "recovery_rate": NaN,
+        "recovery_rate_raw": null,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "LVDT"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      }
+    },
+    "Mic": {
+      "zero_out": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.5277777777777778,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.37962962962962965,
+        "absolute_improvement": 0.36111111111111105,
+        "recovery_rate": 0.9512195121951217,
+        "recovery_rate_raw": 0.9512195121951217,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "Mic"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "replay_same": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.8796296296296297,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.02777777777777779,
+        "absolute_improvement": 0.00925925925925919,
+        "recovery_rate": 0.33333333333333065,
+        "recovery_rate_raw": 0.33333333333333065,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "Mic"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "replay_cross": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.7962962962962963,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.11111111111111116,
+        "absolute_improvement": 0.09259259259259256,
+        "recovery_rate": 0.8333333333333327,
+        "recovery_rate_raw": 0.8333333333333327,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "Mic"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "scale_attenuation": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.6574074074074074,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.25,
+        "absolute_improvement": 0.2314814814814814,
+        "recovery_rate": 0.9259259259259256,
+        "recovery_rate_raw": 0.9259259259259256,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "Mic"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "scale_gain": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.7685185185185185,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.13888888888888895,
+        "absolute_improvement": 0.12037037037037035,
+        "recovery_rate": 0.8666666666666661,
+        "recovery_rate_raw": 0.8666666666666661,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "Mic"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "rotation": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.8333333333333334,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.07407407407407407,
+        "absolute_improvement": 0.05555555555555547,
+        "recovery_rate": 0.7499999999999989,
+        "recovery_rate_raw": 0.7499999999999989,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 50,
+        "n_attack_missed": 4,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.07407407407407407,
+        "detection_rate": 0.9259259259259259,
+        "attacked_subset": [
+          "Mic"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "bias": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.9074074074074074,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.0,
+        "absolute_improvement": -0.0185185185185186,
+        "recovery_rate": NaN,
+        "recovery_rate_raw": null,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "Mic"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      }
+    },
+    "LVDT_Mic": {
+      "zero_out": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.5092592592592593,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.39814814814814814,
+        "absolute_improvement": 0.37962962962962954,
+        "recovery_rate": 0.9534883720930231,
+        "recovery_rate_raw": 0.9534883720930231,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "LVDT",
+          "Mic"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "replay_same": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.8796296296296297,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.02777777777777779,
+        "absolute_improvement": 0.00925925925925919,
+        "recovery_rate": 0.33333333333333065,
+        "recovery_rate_raw": 0.33333333333333065,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "LVDT",
+          "Mic"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "replay_cross": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.7129629629629629,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.19444444444444453,
+        "absolute_improvement": 0.17592592592592593,
+        "recovery_rate": 0.9047619047619044,
+        "recovery_rate_raw": 0.9047619047619044,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "LVDT",
+          "Mic"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "scale_attenuation": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.6111111111111112,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.2962962962962963,
+        "absolute_improvement": 0.2777777777777777,
+        "recovery_rate": 0.9374999999999997,
+        "recovery_rate_raw": 0.9374999999999997,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "LVDT",
+          "Mic"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "scale_gain": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.6851851851851852,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.2222222222222222,
+        "absolute_improvement": 0.2037037037037036,
+        "recovery_rate": 0.9166666666666663,
+        "recovery_rate_raw": 0.9166666666666663,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "LVDT",
+          "Mic"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "rotation": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.8240740740740741,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.08333333333333337,
+        "absolute_improvement": 0.06481481481481477,
+        "recovery_rate": 0.7777777777777769,
+        "recovery_rate_raw": 0.7777777777777769,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "LVDT",
+          "Mic"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      },
+      "bias": {
+        "perfect_acc": 0.9074074074074074,
+        "baseline_acc": 0.9074074074074074,
+        "gated_acc": 0.8888888888888888,
+        "gap": 0.0,
+        "absolute_improvement": -0.0185185185185186,
+        "recovery_rate": NaN,
+        "recovery_rate_raw": null,
+        "n_mixed": 108,
+        "n_clean_flagged": 5,
+        "n_attack_detected": 54,
+        "n_attack_missed": 0,
+        "type_I_rate": 0.09259259259259259,
+        "type_II_rate": 0.0,
+        "detection_rate": 1.0,
+        "attacked_subset": [
+          "LVDT",
+          "Mic"
+        ],
+        "safe_sensors": [
+          "AE",
+          "Power"
+        ],
+        "detector_method": "v1"
+      }
+    }
+  }
+}
